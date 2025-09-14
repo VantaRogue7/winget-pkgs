@@ -1,0 +1,26 @@
+# Created using wingetcreate 1.10.3.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+
+PackageIdentifier: Geph.Geph
+PackageVersion: 5.2.0
+InstallerLocale: en-US
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 6.1.7601.0
+InstallerType: inno
+Scope: machine
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+UpgradeBehavior: install
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x86
+  InstallerUrl: https://dl.geph.io/geph-releases/windows-stable/5.2.0/geph-windows-setup.exe
+  InstallerSha256: 260E41CD8CD82A3D087363F6B3A8A4099BE79A7196BA78AA4E4694B0819E4403
+ManifestType: installer
+ManifestVersion: 1.10.0
